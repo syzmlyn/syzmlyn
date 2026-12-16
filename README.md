@@ -35,13 +35,8 @@ Currently, I'm focused on:
 ### Programming Languages
 <!-- Add only languages you can genuinely work with. -->
 <p>
-  [ADD YOUR PROGRAMMING LANGUAGE BADGES HERE]
-</p>
-
-### Tools & Technologies
-<!-- Add tools after gaining practical experience with them. -->
-<p>
-  [ADD YOUR TOOLS AND TECHNOLOGIES HERE]
+  -Java Language
+  -C++
 </p>
 
 ### Areas of Knowledge
@@ -79,24 +74,6 @@ Here are some projects that reflect my learning journey and interests.
 - Explored user challenges involving task management, time management, and everyday organisation.
 - Applied design-thinking principles to develop user-centred solutions.
 - Worked on prototype screens, navigation, testing, and project documentation.
-
-**Technologies:** [ADD ACTUAL TOOLS USED]
-
-**Repository:** [ADD PROJECT LINK]
-
----
-
-### 2. [YOUR NEXT PROJECT]
-
-**Category:** [PROJECT CATEGORY]
-
-- [Briefly describe the problem your project addresses.]
-- [Explain what you developed.]
-- [Highlight your individual contribution.]
-
-**Technologies:** [TECH STACK]
-
-**Repository:** [PROJECT LINK]
 
 ---
 
