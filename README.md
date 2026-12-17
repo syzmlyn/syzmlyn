@@ -1,4 +1,4 @@
-# Hi there, I'm placeholder twin 👋
+# Hi there, I'm NOOR SYAZA MALYANA BINTI NOR AZIZ 👋
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=false&vCenter=true&width=650&lines=Network+%26+Security+Student;Exploring+Cybersecurity+%26+Networking;Java+%7C+C%2B%2B+Developer;Learning.+Building.+Improving.)
 
