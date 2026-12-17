@@ -1,8 +1,10 @@
-# Hi there, I'm NOOR SYAZA MALYANA BINTI NOR AZIZ 👋
+# Hi there, I'm placeholder twin 👋
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=false&vCenter=true&width=650&lines=Network+%26+Security+Student;Exploring+Cybersecurity+%26+Networking;Java+%7C+C%2B%2B+Developer;Learning.+Building.+Improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=38BDF8\&center=false\&vCenter=true\&width=650\&lines=Network+%26+Security+Student;Exploring+Cybersecurity+%26+Networking;Java+%7C+C%2B%2B+Developer;Learning.+Building.+Improving)." alt="Typing SVG" />
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=false&vCenter=true&width=650&lines=Network+%26+Security+Student;Exploring+Cybersecurity+%26+Networking;Java+%7C+C%2B%2B+Developer;Learning.+Building.+Improving.)
 
-\<p>   \<img src="[https://img.shields.io/badge/University-UTM-003B71?style=for-the-badge&logo=google-scholar&logoColor=white](https://img.shields.io/badge/University-UTM-003B71?style=for-the-badge\&logo=google-scholar\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Field-Network%20%26%20Security-0EA5E9?style=for-the-badge](https://img.shields.io/badge/Field-Network%20%26%20Security-0EA5E9?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Focus-Cybersecurity-22C55E?style=for-the-badge](https://img.shields.io/badge/Focus-Cybersecurity-22C55E?style=for-the-badge)" /> \</p>
+![UTM](https://img.shields.io/badge/University-UTM-003B71?style=for-the-badge&logo=google-scholar&logoColor=white)
+![Network Security](https://img.shields.io/badge/Field-Network%20%26%20Security-0EA5E9?style=for-the-badge)
+![Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-22C55E?style=for-the-badge)
 
 ---
 
@@ -28,14 +30,15 @@ Currently, I'm focused on:
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Java-Intermediate-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-Intermediate-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/C%2B%2B-Intermediate-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-Intermediate-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />
-\</p>
+![Java](https://img.shields.io/badge/Java-Intermediate-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-Intermediate-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ### Development Tools
 
-\<p>   \<img src="[https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Dev--C%2B%2B-00599C?style=for-the-badge](https://img.shields.io/badge/Dev--C%2B%2B-00599C?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</p>
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Dev-C++](https://img.shields.io/badge/Dev--C%2B%2B-00599C?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ### Areas of Interest
 
@@ -70,7 +73,7 @@ I'm particularly interested in exploring:
 - Explored the components and fundamentals of personal computer assembly.
 - Learned about the hardware components that work together to form a computer system.
 
-**Technologies / Tools:** [ADD TOOLS USED]
+**Tools:** [ADD TOOLS USED]
 
 **Repository:** [ADD PROJECT LINK]
 
@@ -82,7 +85,7 @@ I'm particularly interested in exploring:
 - Explored the theme of Human-AI Synergy in Pedagogy.
 - Collaborated with team members in preparing the project's video presentation.
 
-**Technologies / Tools:** [ADD TOOLS USED]
+**Tools:** [ADD TOOLS USED]
 
 **Repository / Video:** [ADD PROJECT LINK]
 
@@ -93,7 +96,7 @@ I'm particularly interested in exploring:
 - Developed a poster based on an industry talk titled "From Developer to CEO".
 - Presented key ideas and insights from the industry talk through visual communication.
 
-**Technologies / Tools:** [ADD DESIGN TOOLS USED]
+**Tools:** [ADD DESIGN TOOLS USED]
 
 **Repository:** [ADD PROJECT LINK]
 
@@ -101,13 +104,13 @@ I'm particularly interested in exploring:
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=syzmlyn&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=syzmlyn\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=syzmlyn&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=syzmlyn\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=syzmlyn&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=syzmlyn&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=syzmlyn\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=syzmlyn&layout=compact&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=syzmlyn&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=syzmlyn\&theme=tokyo-night\&hide_border=true)" alt="GitHub Contribution Activity" />
-\</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=syzmlyn&theme=tokyonight&hide_border=true)
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=syzmlyn&theme=tokyo-night&hide_border=true)
 
 ---
 
@@ -122,11 +125,13 @@ I'm particularly interested in exploring:
 ### Education
 
 **Universiti Teknologi Malaysia (UTM)**
-Bachelor's Degree in [OFFICIAL PROGRAMME NAME]
+
+Bachelor's Degree in [OFFICIAL PROGRAMME NAME]  
 2026 – Present
 
 **Kolej Matrikulasi Johor (KMJ)**
-Matriculation Programme
+
+Matriculation Programme  
 [START YEAR] – 2026
 
 ---
@@ -135,19 +140,14 @@ Matriculation Programme
 
 I'm always interested in connecting with fellow students, developers, and technology enthusiasts.
 
-\<p>
-&#x20; \<a href="[https://github.com/syzmlyn](https://github.com/syzmlyn)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/syaza-malyana-470122452/](https://www.linkedin.com/in/syaza-malyana-470122452/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/syzmlyn)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syaza-malyana-470122452/)
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Every expert was once a beginner."\</i>
-&#x20; \<br/>\<br/>
-&#x20; ⭐ Thanks for visiting my profile!
-\</p>
+<p align="center">
+  <i>"Every expert was once a beginner."</i>
+  <br><br>
+  ⭐ Thanks for visiting my profile!
+</p>
