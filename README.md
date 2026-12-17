@@ -25,7 +25,6 @@ I'm a **Network & Security student at Universiti Teknologi Malaysia (UTM)** with
 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Dev-C++](https://img.shields.io/badge/Dev--C%2B%2B-00599C?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ### Areas of Interest
@@ -54,37 +53,37 @@ I'm particularly interested in exploring:
 
 ## 🚀 Featured Projects
 
-### 1. PC Assembly Project 🖥️
+### 1. Hands on PC Assembly Project 🖥️
 
 **Category:** Computer Hardware | Computer Systems
 
 - Explored the components and fundamentals of personal computer assembly.
 - Learned about the hardware components that work together to form a computer system.
 
-**Tools:** [ADD TOOLS USED]
+**Tools:** Physical PC components, screwdriver
 
 **Repository:** [ADD PROJECT LINK]
 
-### 2. NALI 2026 – Video Interview 🎥
+### 2. Visit to NALI 2026 – Video Interview 🎥
 
 **Category:** Video Production | Academic Project | Collaboration
 
 - Participated in a group video interview project for NALI 2026.
 - Explored the theme of Human-AI Synergy in Pedagogy.
 - Collaborated with team members in preparing the project's video presentation.
-
-**Tools:** [ADD TOOLS USED]
+  
+**Tools:** Canva, CapCut, Voice Recorder, Google Flow
 
 **Repository / Video:** [ADD PROJECT LINK]
 
-### 3. Industry Talk Poster – From Developer to CEO 🎨
+### 3. TIS Webinar Industry Talk Poster – From Developer to CEO 🎨
 
 **Category:** Graphic Design | Academic Assignment
 
 - Developed a poster based on an industry talk titled "From Developer to CEO".
 - Presented key ideas and insights from the industry talk through visual communication.
 
-**Tools:** [ADD DESIGN TOOLS USED]
+**Tools:** Canva
 
 **Repository:** [ADD PROJECT LINK]
 
@@ -107,21 +106,26 @@ I'm particularly interested in exploring:
 ### Academic Achievements
 
 - 🌟 Achieved straight As in SPM.
-- 📚 Achieved a CGPA of **3.96** in Semester 1 at Kolej Matrikulasi Johor.
-- 🏅 Achieved a perfect CGPA of **4.00** in Semester 2 at Kolej Matrikulasi Johor.
+- 📚 Achieved level C1 in CEFR.
+- 🏅 Achieved a CGPA of **3.96** at Kolej Matrikulasi Johor.
+- 💬 Achieved Band 4 in MUET during matriculation programme.
 
 ### Education
 
-**Universiti Teknologi Malaysia (UTM)**
+**Universiti Teknologi Malaysia (UTM)**🎓
 
-Bachelor's Degree in [OFFICIAL PROGRAMME NAME]  
+Bachelor's Degree in Computer Science (Computer Networks And Security) With Honours (SECRH)
 2026 – Present
 
-**Kolej Matrikulasi Johor (KMJ)**
+**Kolej Matrikulasi Johor (KMJ)**📚
 
-Matriculation Programme  
-[START YEAR] – 2026
+Matriculation Programme - Physical Science 
+2025 – 2026
 
+**Sekolah Menengah Kebangsaan Kota Masai 2**🎒
+
+Science Stream Student
+2020 - 2025
 ---
 
 ## 📫 Let's Connect!
