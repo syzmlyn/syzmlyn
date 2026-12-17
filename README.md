@@ -112,20 +112,19 @@ I'm particularly interested in exploring:
 
 ### Education
 
-**Universiti Teknologi Malaysia (UTM)**🎓
-
+**Universiti Teknologi Malaysia (UTM)** 🎓
 Bachelor's Degree in Computer Science (Computer Networks And Security) With Honours (SECRH)
 2026 – Present
 
-**Kolej Matrikulasi Johor (KMJ)**📚
-
+**Kolej Matrikulasi Johor (KMJ)** 📚
 Matriculation Programme - Physical Science 
 2025 – 2026
 
-**Sekolah Menengah Kebangsaan Kota Masai 2**🎒
-
+**Sekolah Menengah Kebangsaan Kota Masai 2** 🎒
 Science Stream Student
 2020 - 2025
+
+
 ---
 
 ## 📫 Let's Connect!
