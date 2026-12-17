@@ -146,8 +146,33 @@ I'm always interested in connecting with fellow students, developers, and techno
 
 ---
 
-<p align="center">
-  <i>"Every expert was once a beginner."</i>
+<div align="center">
+
+  <br>
+
+  <img src="https://img.shields.io/badge/USER-syzmlyn-00C781?style=flat-square&labelColor=080D0B" />
+
   <br><br>
-  ⭐ Thanks for visiting my profile!
-</p>
+
+  <p>
+    <code>$ ./mindset.sh</code>
+  </p>
+
+  <h2>
+    Dedicated to learn,
+    <br>
+    <span>ready to earn.</span>
+  </h2>
+
+  <img src="https://img.shields.io/badge/LEARN-BUILD-00C781?style=for-the-badge&labelColor=080D0B" />
+
+  <br><br>
+
+  <sub>LEARN · BUILD · GROW</sub>
+
+  <br><br>
+
+  <sub>Thanks for visiting my profile.</sub>
+
+</div>
+
