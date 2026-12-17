@@ -10,19 +10,7 @@
 
 ## 👩‍💻 About Me
 
-I'm a **Network & Security student at Universiti Teknologi Malaysia (UTM)** with a growing interest in cybersecurity, computer networks, and software development.
-
-I enjoy exploring how technology works, solving problems, and continuously challenging myself to learn new things.
-
-Currently, I'm focused on:
-
-- 🎓 Strengthening my foundation in computer science and information technology.
-- 🔐 Exploring cybersecurity and network security concepts.
-- 💻 Developing my programming skills in Java and C++.
-- 🌐 Learning about computer networks and system architecture.
-- 🚀 Building practical projects and expanding my technical portfolio.
-
-**My Goal:** To develop into a cybersecurity professional capable of contributing to safer and more reliable digital environments.
+I'm a **Network & Security student at Universiti Teknologi Malaysia (UTM)** with a growing interest in cybersecurity and computer networks. I'm naturally curious about how technology evolves and how it tackles today's challenges, especially in terms of digital security. I strive to explore how things work, exposing myself with new concepts and how it can be deploy into something practical ┖[ ◨ ▾ ◨]┒ ~
 
 ---
 
