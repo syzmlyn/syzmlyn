@@ -59,6 +59,7 @@ I'm particularly interested in exploring:
 
 - Explored the components and fundamentals of personal computer assembly.
 - Learned about the hardware components that work together to form a computer system.
+- Discovered appropriate steps on how to disassemble and re-assemble the PC.
 
 **Tools:** Physical PC components, screwdriver
 
